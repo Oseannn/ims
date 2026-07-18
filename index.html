@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>IMS - Sablage &amp; Peinture Industrielle</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Montserrat:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-secondary-fixed": "#311300",
+                      "surface-dim": "#d9dadb",
+                      "error-container": "#ffdad6",
+                      "on-background": "#191c1d",
+                      "inverse-on-surface": "#f0f1f2",
+                      "on-error-container": "#93000a",
+                      "error": "#ba1a1a",
+                      "on-surface": "#191c1d",
+                      "on-primary-fixed": "#031846",
+                      "surface-container-high": "#e7e8e9",
+                      "secondary-fixed": "#ffdcc6",
+                      "outline": "#757680",
+                      "on-surface-variant": "#45464f",
+                      "surface-container-highest": "#e1e3e4",
+                      "primary-fixed": "#dbe1ff",
+                      "on-secondary": "#ffffff",
+                      "outline-variant": "#c5c6d0",
+                      "secondary": "#964900",
+                      "surface-container-low": "#f3f4f5",
+                      "tertiary-fixed": "#d8e2ff",
+                      "on-tertiary-container": "#7a89ac",
+                      "background": "#f8f9fa",
+                      "on-error": "#ffffff",
+                      "tertiary": "#000a22",
+                      "on-primary-container": "#7788bc",
+                      "on-primary": "#ffffff",
+                      "tertiary-container": "#11213f",
+                      "tertiary-fixed-dim": "#b7c6ec",
+                      "secondary-container": "#ff8928",
+                      "primary": "#000928",
+                      "surface-container-lowest": "#ffffff",
+                      "secondary-fixed-dim": "#ffb786",
+                      "on-secondary-fixed-variant": "#723600",
+                      "surface": "#f8f9fa",
+                      "surface-bright": "#f8f9fa",
+                      "on-tertiary": "#ffffff",
+                      "on-tertiary-fixed-variant": "#384766",
+                      "on-secondary-container": "#642f00",
+                      "inverse-surface": "#2e3132",
+                      "inverse-primary": "#b4c5fd",
+                      "surface-variant": "#e1e3e4",
+                      "on-primary-fixed-variant": "#344574",
+                      "on-tertiary-fixed": "#0a1b38",
+                      "primary-container": "#0b1f4d",
+                      "surface-tint": "#4c5d8e",
+                      "surface-container": "#edeeef",
+                      "primary-fixed-dim": "#b4c5fd",
+                      "brand-orange": "#F58220"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "xs": "4px",
+                      "xl": "80px",
+                      "lg": "48px",
+                      "gutter": "24px",
+                      "sm": "12px",
+                      "margin-desktop": "64px",
+                      "base": "8px",
+                      "margin-mobile": "16px",
+                      "md": "24px"
+              },
+              "fontFamily": {
+                      "headline-md": ["Montserrat", "sans-serif"],
+                      "label-bold": ["Inter", "sans-serif"],
+                      "headline-lg": ["Montserrat", "sans-serif"],
+                      "body-md": ["Inter", "sans-serif"],
+                      "headline-lg-mobile": ["Montserrat", "sans-serif"],
+                      "display-lg": ["Montserrat", "sans-serif"],
+                      "body-lg": ["Inter", "sans-serif"]
+              },
+              "fontSize": {
+                      "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "label-bold": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}],
+                      "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+              },
+              "boxShadow": {
+                  "ambient": "0px 4px 20px rgba(11, 31, 77, 0.08)"
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface antialiased font-body-md text-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="bg-surface dark:bg-inverse-surface shadow-sm docked full-width top-0 sticky z-50 transition-all duration-300">
+<div class="flex justify-between items-center w-full px-margin-desktop py-4 max-w-7xl mx-auto z-50">
+<div class="text-headline-md font-headline-md font-bold text-primary dark:text-inverse-primary flex items-center gap-2">
+<span class="material-symbols-outlined text-brand-orange text-3xl">format_paint</span>
+                IMS
+            </div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-primary dark:text-inverse-primary border-b-2 border-primary dark:border-inverse-primary pb-1 font-label-bold text-label-bold" href="#">Accueil</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors font-label-bold text-label-bold" href="#services">Nos Services</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors font-label-bold text-label-bold" href="#realisations">Réalisations</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors font-label-bold text-label-bold" href="#apropos">À propos</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors font-label-bold text-label-bold" href="#contact">Contact</a>
+</div>
+<button class="hidden md:flex items-center justify-center bg-brand-orange text-white px-6 py-3 rounded hover:bg-orange-600 transition-colors font-label-bold text-label-bold shadow-ambient hover:-translate-y-1 duration-200">
+                Demander un devis
+            </button>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative w-full min-h-[921px] flex items-center pt-20 pb-16 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="bg-cover bg-center w-full h-full absolute inset-0" data-alt="A cinematic, high-resolution photograph of an industrial worker in full protective gear performing sandblasting on a massive steel structure. The scene is dynamic with sparks and dust, illuminated by bright, cool-toned industrial lighting against a deep navy backdrop. Professional corporate modern aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAHKkwZmFL3voHPv8h1XgeqBAO9TVxqEAlgxixv7c0esW5fl21P_IbUBi-96NbbcTYKRJG-Ec3fZKNHvUV4LXpwJMLl6HU64MZai6g37XXPbA7XISrB7OFeQfnlNVZI7qK8DOcR6RPPCfwUclmoGFx-r_pMBiyu4OaTi0O9c6ws0MsJ4-sIpZIVJC53OIRXil6VilNpSWCGBBhU60WbKE5XJ_JBoA5fe-14ItnltvN6BSJGwqKotLhMJObkjimJkcG89UkOqCyq0w')"></div>
+<div class="absolute inset-0 bg-primary/70 mix-blend-multiply"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-primary-container via-primary/80 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop w-full text-white reveal">
+<div class="max-w-3xl">
+<div class="inline-flex items-center gap-2 px-4 py-2 bg-brand-orange/20 border border-brand-orange/50 rounded-full mb-6">
+<span class="material-symbols-outlined text-brand-orange text-sm">verified</span>
+<span class="font-label-bold text-label-bold text-brand-orange">Qualité • Sécurité • Performance</span>
+</div>
+<h1 class="font-display-lg text-display-lg md:text-6xl text-white mb-6 leading-tight">
+                    SABLAGE &amp; <br/><span class="text-brand-orange">PEINTURE INDUSTRIELLE</span>
+</h1>
+<p class="font-body-lg text-body-lg text-inverse-on-surface mb-10 max-w-2xl opacity-90">
+                    Votre partenaire de confiance pour tous vos travaux de sablage et de peinture industrielle. Excellence et rigueur au service de vos installations.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4 mb-16">
+<button class="bg-brand-orange text-white px-8 py-4 rounded font-label-bold text-label-bold hover:bg-orange-600 transition-all shadow-lg hover:-translate-y-1">
+                        Demander un devis
+                    </button>
+<button class="bg-transparent border-2 border-white text-white px-8 py-4 rounded font-label-bold text-label-bold hover:bg-white hover:text-primary transition-all hover:-translate-y-1">
+                        Nous contacter
+                    </button>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-6 border-t border-white/20 pt-8">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-brand-orange text-3xl">timer</span>
+<span class="font-label-bold text-label-bold text-sm">Intervention rapide</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-brand-orange text-3xl">verified</span>
+<span class="font-label-bold text-label-bold text-sm">Qualité garantie</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-brand-orange text-3xl">event_available</span>
+<span class="font-label-bold text-label-bold text-sm">Respect des délais</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-brand-orange text-3xl">group</span>
+<span class="font-label-bold text-label-bold text-sm">Équipe expérimentée</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="py-xl bg-surface-container-lowest" id="services">
+<div class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-16 reveal">
+<span class="text-brand-orange font-label-bold text-label-bold uppercase tracking-wider">Expertise Technique</span>
+<h2 class="font-headline-lg text-headline-lg text-primary mt-2">Nos Services</h2>
+<div class="w-24 h-1 bg-brand-orange mx-auto mt-6"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="bg-white rounded-lg shadow-ambient overflow-hidden hover:-translate-y-2 transition-transform duration-300 reveal group">
+<div class="h-48 overflow-hidden relative">
+<div class="bg-cover bg-center w-full h-full transform group-hover:scale-105 transition-transform duration-500" data-alt="A close-up shot of industrial sandblasting equipment operating on a rusted metal surface, transforming it to clean steel. High contrast, sharp focus, corporate industrial style." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBbieNpdUI2pBgphiQe4JvXI6-Nd4DYNNaAaFCcet5uRvFo9wCI0ZWUyn2BjCNKSd_dFBzQnnzlpWoFZVwlYgePk1BsVs7wrSd0DxzS8l0KPoQIACaSknFFOOMNo31tuGdTk-0zImuEnHV0ucczmf5a1J2oEqzEpkTPOyfhIMlk6cwDBEt2b2oJveGIDgOKVpKkbH3QNzHJnAAfgihgr2u_4AshQbLTh-V52KCcxrXv_MS_gyZtBrUCZXpK4asfioTpWU0AsyfMTw')"></div>
+<div class="absolute top-4 left-4 bg-primary text-white p-2 rounded">
+<span class="material-symbols-outlined">water_drop</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Sablage industriel</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 line-clamp-3">Préparation de surface haute performance pour éliminer la rouille, l'oxydation et les anciens revêtements.</p>
+<a class="text-brand-orange font-label-bold text-label-bold flex items-center gap-2 hover:gap-3 transition-all" href="#">
+                            En savoir plus <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-white rounded-lg shadow-ambient overflow-hidden hover:-translate-y-2 transition-transform duration-300 reveal group" style="transition-delay: 100ms;">
+<div class="h-48 overflow-hidden relative">
+<div class="bg-cover bg-center w-full h-full transform group-hover:scale-105 transition-transform duration-500" data-alt="A professional painter in full protective gear applying an industrial coating to a large pipeline. Bright lighting, clean environment, corporate industrial aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD8chE3QifN4i-bGJhFK72mRPJAmTRCjdqzxdqeiuzJ21ug3UVLg_hPvn6dEKTppwO3ngxiGCuo0veCT_zTL6BmJp4-Gb8uLNiiFYKP6TSSQmyPLk1A_2Ol44UrVAw59haQ2OX-vprR2GQUMZIFBKMT1rSyR8xeOOZQpg3cAalUA-qjz3Z_twPeESUEOh5G0xsJcjkYBx4R8ngXntyIAm-kx5zHbtKwEN17Jf9Ebw42McYH1IB3X3ipJ12fCNB6tW4EAC0_ZkoO0w')"></div>
+<div class="absolute top-4 left-4 bg-primary text-white p-2 rounded">
+<span class="material-symbols-outlined">format_paint</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Peinture industrielle</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 line-clamp-3">Application de systèmes de peinture technique pour la protection et l'esthétique de vos installations.</p>
+<a class="text-brand-orange font-label-bold text-label-bold flex items-center gap-2 hover:gap-3 transition-all" href="#">
+                            En savoir plus <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-white rounded-lg shadow-ambient overflow-hidden hover:-translate-y-2 transition-transform duration-300 reveal group" style="transition-delay: 200ms;">
+<div class="h-48 overflow-hidden relative">
+<div class="bg-cover bg-center w-full h-full transform group-hover:scale-105 transition-transform duration-500" data-alt="Close up of a highly durable anti-corrosion coating on steel structural beams in a marine or heavy industrial environment. Technical, precise, clean look." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBKgkH_WfAXX2Z5P474_6uGe8YXznbPzSz9eW40-cE5NAMxd8q-YVhIKf11wSNyO2fy9r31yqO-_aTDobb8v4J0dy67C7h9MS8b2EfJdKhvrvrH_X9OfATK4NO19KjhgxcDMxbcXLQhUUd0ZL15H7Ug4XVLcCN-4gjmtYGTC_fB3N8bvVwSSijQm7dpnTDzegTODgOVXFrY3qdW7tkuC15MbRxYoDhnxddKPBYyouFwVcwpb5AvXJWo8ESTbYz5BcxkeVGPeolWrA')"></div>
+<div class="absolute top-4 left-4 bg-primary text-white p-2 rounded">
+<span class="material-symbols-outlined">shield</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Traitement anticorrosion</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 line-clamp-3">Solutions de protection longue durée contre les environnements agressifs et la corrosion.</p>
+<a class="text-brand-orange font-label-bold text-label-bold flex items-center gap-2 hover:gap-3 transition-all" href="#">
+                            En savoir plus <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Choose Us -->
+<section class="py-xl bg-surface reveal">
+<div class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="flex flex-col lg:flex-row gap-lg items-center">
+<div class="w-full lg:w-1/2">
+<span class="text-brand-orange font-label-bold text-label-bold uppercase tracking-wider">Notre Valeur Ajoutée</span>
+<h2 class="font-headline-lg text-headline-lg text-primary mt-2 mb-8">Pourquoi choisir IMS ?</h2>
+<ul class="space-y-4 mb-8">
+<li class="flex items-start gap-4 p-4 bg-white rounded-lg shadow-ambient">
+<span class="material-symbols-outlined text-brand-orange mt-1">check_circle</span>
+<span class="font-body-md text-body-md text-primary font-semibold">Travail de qualité professionnelle</span>
+</li>
+<li class="flex items-start gap-4 p-4 bg-white rounded-lg shadow-ambient">
+<span class="material-symbols-outlined text-brand-orange mt-1">check_circle</span>
+<span class="font-body-md text-body-md text-primary font-semibold">Respect des délais</span>
+</li>
+<li class="flex items-start gap-4 p-4 bg-white rounded-lg shadow-ambient">
+<span class="material-symbols-outlined text-brand-orange mt-1">check_circle</span>
+<span class="font-body-md text-body-md text-primary font-semibold">Équipe qualifiée et expérimentée</span>
+</li>
+<li class="flex items-start gap-4 p-4 bg-white rounded-lg shadow-ambient">
+<span class="material-symbols-outlined text-brand-orange mt-1">check_circle</span>
+<span class="font-body-md text-body-md text-primary font-semibold">Solutions adaptées à vos besoins</span>
+</li>
+<li class="flex items-start gap-4 p-4 bg-white rounded-lg shadow-ambient">
+<span class="material-symbols-outlined text-brand-orange mt-1">check_circle</span>
+<span class="font-body-md text-body-md text-primary font-semibold">Intervention sur sites industriels et chantiers</span>
+</li>
+</ul>
+</div>
+<div class="w-full lg:w-1/2 relative h-[600px] rounded-xl overflow-hidden shadow-ambient">
+<div class="bg-cover bg-center w-full h-full" data-alt="A wide angle shot of a massive industrial facility where workers in bright protective suits are inspecting freshly painted steel structures. High-end architectural photography style, clean, professional, instilling trust." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAp9775UaKo6mivrMml7wvp0J5t5u9N_QAfwSyfr1_WUQY0RZDhof5mvGsMzp4EnxkIF3nQtwHntp5rvZQ3mv6vlAML7VNFi6tAZvpjPXwUl4eTlOzszGPY4nabgykQan0zywlPU0xPdq5G-PEvIAlWGFs9XfxgcgWmrEpSmKiSSY_LPopuqdkvE6pp3gZj9fY2C1TLwjBA6JwirkSCio5TZtb-n7e8DqrhZIy6XRl6AN0qPRkY0TYGd4dJyjVLOKoHbWTGUsFGSA')"></div>
+<div class="absolute bottom-0 left-0 right-0 bg-primary/90 backdrop-blur-sm p-8 flex justify-around">
+<div class="text-center text-white">
+<span class="material-symbols-outlined text-4xl text-brand-orange mb-2">verified_user</span>
+<div class="font-label-bold text-label-bold">SÉCURITÉ</div>
+</div>
+<div class="text-center text-white">
+<span class="material-symbols-outlined text-4xl text-brand-orange mb-2">speed</span>
+<div class="font-label-bold text-label-bold">PERFORMANCE</div>
+</div>
+<div class="text-center text-white">
+<span class="material-symbols-outlined text-4xl text-brand-orange mb-2">military_tech</span>
+<div class="font-label-bold text-label-bold">QUALITÉ</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Engagement Section -->
+<section class="py-xl bg-primary text-white reveal">
+<div class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop text-center">
+<h2 class="font-headline-lg text-headline-lg mb-12">L'EXCELLENCE AU SERVICE DE VOS PROJETS</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="p-8 border border-white/20 rounded-lg hover:bg-white/5 transition-colors">
+<span class="material-symbols-outlined text-6xl text-brand-orange mb-4">gpp_good</span>
+<h3 class="font-headline-md text-headline-md mb-2">RIGUEUR</h3>
+<p class="font-body-md text-inverse-on-surface opacity-80">Sécurité et protection optimale pour vos installations.</p>
+</div>
+<div class="p-8 border border-white/20 rounded-lg hover:bg-white/5 transition-colors">
+<span class="material-symbols-outlined text-6xl text-brand-orange mb-4">handshake</span>
+<h3 class="font-headline-md text-headline-md mb-2">ENGAGEMENT</h3>
+<p class="font-body-md text-inverse-on-surface opacity-80">Un partenariat fiable pour la durabilité de vos structures.</p>
+</div>
+<div class="p-8 border border-white/20 rounded-lg hover:bg-white/5 transition-colors">
+<span class="material-symbols-outlined text-6xl text-brand-orange mb-4">workspace_premium</span>
+<h3 class="font-headline-md text-headline-md mb-2">CONFIANCE</h3>
+<p class="font-body-md text-inverse-on-surface opacity-80">Des résultats professionnels garantis à chaque intervention.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer Component -->
+<footer class="bg-primary dark:bg-tertiary-container grid grid-cols-1 md:grid-cols-4 gap-lg px-margin-desktop py-xl max-w-7xl mx-auto w-full flat no shadows">
+<div class="col-span-1 md:col-span-1">
+<div class="text-headline-md font-headline-md font-bold text-on-primary dark:text-on-tertiary-container mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-brand-orange text-3xl">format_paint</span>
+                IMS
+            </div>
+<p class="text-on-primary/80 font-body-md text-body-md mb-6">Votre partenaire de confiance pour tous vos travaux de sablage et de peinture industrielle.</p>
+</div>
+<div class="col-span-1">
+<h4 class="font-label-bold text-label-bold text-on-primary mb-4 uppercase tracking-wider">Navigation</h4>
+<ul class="space-y-2">
+<li><a class="text-on-primary/80 dark:text-on-tertiary-container/80 hover:text-on-primary dark:hover:text-on-tertiary-container hover:translate-x-1 transition-transform duration-200 font-body-md text-body-md block focus:ring-2 ring-secondary" href="#">Accueil</a></li>
+<li><a class="text-on-primary/80 dark:text-on-tertiary-container/80 hover:text-on-primary dark:hover:text-on-tertiary-container hover:translate-x-1 transition-transform duration-200 font-body-md text-body-md block focus:ring-2 ring-secondary" href="#">Nos Services</a></li>
+<li><a class="text-on-primary/80 dark:text-on-tertiary-container/80 hover:text-on-primary dark:hover:text-on-tertiary-container hover:translate-x-1 transition-transform duration-200 font-body-md text-body-md block focus:ring-2 ring-secondary" href="#">Réalisations</a></li>
+<li><a class="text-on-primary/80 dark:text-on-tertiary-container/80 hover:text-on-primary dark:hover:text-on-tertiary-container hover:translate-x-1 transition-transform duration-200 font-body-md text-body-md block focus:ring-2 ring-secondary" href="#">À propos</a></li>
+</ul>
+</div>
+<div class="col-span-1">
+<h4 class="font-label-bold text-label-bold text-on-primary mb-4 uppercase tracking-wider">Légal</h4>
+<ul class="space-y-2">
+<li><a class="text-on-primary/80 dark:text-on-tertiary-container/80 hover:text-on-primary dark:hover:text-on-tertiary-container hover:translate-x-1 transition-transform duration-200 font-body-md text-body-md block focus:ring-2 ring-secondary" href="#">Mentions Légales</a></li>
+<li><a class="text-on-primary/80 dark:text-on-tertiary-container/80 hover:text-on-primary dark:hover:text-on-tertiary-container hover:translate-x-1 transition-transform duration-200 font-body-md text-body-md block focus:ring-2 ring-secondary" href="#">Politique de Confidentialité</a></li>
+</ul>
+</div>
+<div class="col-span-1">
+<h4 class="font-label-bold text-label-bold text-on-primary mb-4 uppercase tracking-wider">Contact</h4>
+<ul class="space-y-4">
+<li class="flex items-start gap-2 text-on-primary/80 font-body-md text-body-md">
+<span class="material-symbols-outlined text-brand-orange text-xl">location_on</span>
+<span>Route tchengue, Port Gentil</span>
+</li>
+<li class="flex items-start gap-2 text-on-primary/80 font-body-md text-body-md">
+<span class="material-symbols-outlined text-brand-orange text-xl">call</span>
+<span>+241 077 51 98 01<br/>+241 062 94 40 97</span>
+</li>
+<li class="flex items-start gap-2 text-on-primary/80 font-body-md text-body-md">
+<span class="material-symbols-outlined text-brand-orange text-xl">mail</span>
+<span>imsgagon@gmail.com</span>
+</li>
+</ul>
+</div>
+<div class="col-span-1 md:col-span-4 mt-8 pt-8 border-t border-white/20 text-center text-on-primary/60 font-body-md text-body-md">
+            © 2024 IMS - Sablage &amp; Peinture Industrielle. Tous droits réservés.
+        </div>
+</footer>
+<script>
+        // Scroll Reveal Logic
+        document.addEventListener('DOMContentLoaded', () => {
+            const reveals = document.querySelectorAll('.reveal');
+
+            const revealOnScroll = () => {
+                for (let i = 0; i < reveals.length; i++) {
+                    const windowHeight = window.innerHeight;
+                    const elementTop = reveals[i].getBoundingClientRect().top;
+                    const elementVisible = 150;
+
+                    if (elementTop < windowHeight - elementVisible) {
+                        reveals[i].classList.add('active');
+                    }
+                }
+            };
+
+            window.addEventListener('scroll', revealOnScroll);
+            revealOnScroll(); // Trigger on load
+        });
+    </script>
+</body></html>
